@@ -1,1 +1,1 @@
-Welcome to the Island-Bound wiki!
+# Welcome to the Island-Bound Wiki!
