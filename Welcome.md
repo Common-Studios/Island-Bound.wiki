@@ -1,3 +1,2 @@
-# Welcome to the Island Bound Wiki!
-
+# Beginner's Guide
 
